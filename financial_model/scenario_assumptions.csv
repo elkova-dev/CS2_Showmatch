@@ -1,0 +1,12 @@
+input,units,conservative,base,optimistic,classification
+sponsor_package_revenue,USD,25000,60000,110000,Assumption; no public rates or quotes found
+other_commercial_revenue,USD,0,5000,15000,"Assumption; contingent, not guaranteed"
+creative_design_cost,USD,4000,6000,8000,Assumption; requires actual supplier quote
+technology_integration_cost,USD,7000,10000,14000,Assumption; requires technical scope and quote
+event_operations_cost,USD,4000,6000,8000,Assumption; requires event quote
+marketing_creator_cost,USD,3000,5000,8000,Assumption; depends on deliverables / creator fees
+fraud_security_cost,USD,2000,3000,5000,Assumption; depends on threat model
+legal_licensing_cost,USD,5000,6000,8000,Assumption; legal budget estimate only
+measurement_analytics_cost,USD,2000,3000,5000,Assumption; depends on reporting scope
+contingency_rate,percent,0.1,0.1,0.1,Assumption
+target_contribution_margin,percent,0.2,0.2,0.2,Assumption for pricing sensitivity

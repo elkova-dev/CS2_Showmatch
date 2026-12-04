@@ -1,0 +1,4 @@
+tournament_id,tournament,organizer,start_date,end_date,city_country,teams,prize_pool_usd,peak_viewers,average_viewers,hours_watched,source_ids,notes
+COL2026,IEM Cologne Major 2026,ESL FACEIT Group,2026-06-02,2026-06-21,"Cologne, Germany",32,1250000,2751121,627863,100301009,S01;S02;S03,Audience metrics are tournament-wide; values may be revised.
+BUD2025,StarLadder Budapest Major 2025,StarLadder,2025-11-24,2025-12-14,"Budapest, Hungary",32,1250000,1544419,518319,71139221,S05;S06;S08;S10,Audience metrics are tournament-wide; Taverna/Esports Charts snapshot.
+AUS2025,BLAST.tv Austin Major 2025,BLAST,2025-06-03,2025-06-22,"Austin, Texas, USA",32,1250000,1789038,563411,76107382,S06;S16;S17;S28,Peak/HW confirmed by BLAST; average from secondary comparison.

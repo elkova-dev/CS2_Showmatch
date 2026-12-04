@@ -1,0 +1,4 @@
+scenario,revenue,direct_cost,total_cost,contribution,margin,break_even_fee,target_margin_fee
+conservative,25000.0,27000.0,29700.0,-4700.0,-0.188,29700.0,37125.0
+base,65000.0,39000.0,42900.0,22100.0,0.34,37900.0,48625.0
+optimistic,125000.0,56000.0,61600.0,63400.0,0.5072,46600.0,62000.0

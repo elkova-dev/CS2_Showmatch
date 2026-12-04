@@ -1,0 +1,32 @@
+showmatch_id,tournament,team,participant,role,source_ids,notes
+COL26_SM01,Cologne 2026,Team Germany,tabseN,Player,S25,Secondary event-wiki roster source.
+COL26_SM01,Cologne 2026,Team Germany,JDC,Player,S25,Secondary event-wiki roster source.
+COL26_SM01,Cologne 2026,Team Germany,faveN,Player,S25,Secondary event-wiki roster source.
+COL26_SM01,Cologne 2026,Team Germany,s1n,Player,S25,Secondary event-wiki roster source.
+COL26_SM01,Cologne 2026,Team Germany,slaxz-,Player,S25,Secondary event-wiki roster source.
+COL26_SM01,Cologne 2026,Team Germany,Swani,Coach,S25,"Secondary event-wiki source lists Swani as coach, not player."
+COL26_SM01,Cologne 2026,Team Poland,xKacpersky,Player,S25,Secondary event-wiki roster source.
+COL26_SM01,Cologne 2026,Team Poland,innocent,Player,S25,Secondary event-wiki roster source.
+COL26_SM01,Cologne 2026,Team Poland,izak,Player,S25,Secondary event-wiki roster source.
+COL26_SM01,Cologne 2026,Team Poland,SZPERO,Player,S25,Secondary event-wiki roster source.
+COL26_SM01,Cologne 2026,Team Poland,kisserek,Player,S25,Secondary event-wiki roster source.
+BUD25_SM01,Budapest 2025,Team VACO,gAuLeS,Player,S07;S26;S27,HLTV and Liquipedia list Liminha; Offstage lists KSCERATO. Conflict retained.
+BUD25_SM01,Budapest 2025,Team VACO,mch,Player,S07;S26;S27,HLTV and Liquipedia list Liminha; Offstage lists KSCERATO. Conflict retained.
+BUD25_SM01,Budapest 2025,Team VACO,TACO,Player,S07;S26;S27,HLTV and Liquipedia list Liminha; Offstage lists KSCERATO. Conflict retained.
+BUD25_SM01,Budapest 2025,Team VACO,bt0,Player,S07;S26;S27,HLTV and Liquipedia list Liminha; Offstage lists KSCERATO. Conflict retained.
+BUD25_SM01,Budapest 2025,Team VACO,Liminha,Player,S07;S26;S27,HLTV and Liquipedia list Liminha; Offstage lists KSCERATO. Conflict retained.
+BUD25_SM01,Budapest 2025,Team GOAT,jL,Player,S07,HLTV direct match record.
+BUD25_SM01,Budapest 2025,Team GOAT,MICHU,Player,S07,HLTV direct match record.
+BUD25_SM01,Budapest 2025,Team GOAT,Evelone192,Player,S07,HLTV direct match record.
+BUD25_SM01,Budapest 2025,Team GOAT,s1mple,Player,S07,HLTV direct match record.
+BUD25_SM01,Budapest 2025,Team GOAT,Austin,Player,S07,HLTV direct match record.
+AUS25_SM01,Austin 2025,Team USA,skadoodle,Player,S14,BLAST announced lineup; actual participation not independently confirmed for each player.
+AUS25_SM01,Austin 2025,Team USA,n0thing,Player,S14,BLAST announced lineup; actual participation not independently confirmed for each player.
+AUS25_SM01,Austin 2025,Team USA,Grim,Player,S14,BLAST announced lineup; actual participation not independently confirmed for each player.
+AUS25_SM01,Austin 2025,Team USA,EliGE,Player,S14,BLAST announced lineup; actual participation not independently confirmed for each player.
+AUS25_SM01,Austin 2025,Team USA,Gooseman,Player,S14,BLAST announced lineup; actual participation not independently confirmed for each player.
+AUS25_SM01,Austin 2025,Stream Team,ohnePixel,Player,S14,BLAST announced lineup; actual participation not independently confirmed for each player.
+AUS25_SM01,Austin 2025,Stream Team,Dona,Player,S14,BLAST announced lineup; actual participation not independently confirmed for each player.
+AUS25_SM01,Austin 2025,Stream Team,Gaules,Player,S14,BLAST announced lineup; actual participation not independently confirmed for each player.
+AUS25_SM01,Austin 2025,Stream Team,shadowkekw,Player,S14,BLAST announced lineup; actual participation not independently confirmed for each player.
+AUS25_SM01,Austin 2025,Stream Team,Evelone192,Player,S14,BLAST announced lineup; actual participation not independently confirmed for each player.

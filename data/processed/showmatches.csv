@@ -1,0 +1,4 @@
+showmatch_id,tournament_id,date,local_time,team_a,team_b,format,map,score_a,score_b,winner,showmatch_live_viewers,source_ids,notes
+COL26_SM01,COL2026,2026-06-21,14:30,Team Germany,Team Poland,BO1,Cache,13,3,Team Germany,,S04,Dedicated showmatch live metrics not found.
+BUD25_SM01,BUD2025,2025-12-14,16:00,Team VACO,Team GOAT,BO1,Contact (mutators),8,13,Team GOAT,,S07;S08;S26;S27,HLTV and Liquipedia list Liminha; Offstage lists KSCERATO. Conflict retained. Segment audience unknown.
+AUS25_SM01,AUS2025,2025-06-22,12:30 CDT,Team USA,Stream Team,BO1,Nuke,11,13,Stream Team,,S14;S15,Dedicated metrics not found; day-long stream window is not a segment metric.

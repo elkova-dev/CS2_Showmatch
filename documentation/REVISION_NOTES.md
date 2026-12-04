@@ -1,0 +1,8 @@
+# Revision and verification notes — 4 December 2026
+
+- Re-reviewed the original source register using accessible direct pages and indexed excerpts. Two added sources corroborate the Budapest roster and Austin's 32 competitive-team count. The Runestone announcement URL was corrected. S26 was only partially re-accessible; the original reported discrepancy was retained rather than asserted resolved. S22/S23 were not used to substantiate compensation or approval.
+- All nine benchmark audience values were matched to the specific published snapshots (S03, S06, S17). Match scores were checked against HLTV records. XPLAY.GG branding was checked against indexed official VOD metadata. Source access methods and limitations are in the CSV and workbook.
+- Rebuilt the previous Excel workbook, preserving the original analytical registers and adding sensitivity and checks. Corrected target-margin pricing in all scenarios and the original business-case table. Zero revenue yields an undefined margin. All model inputs remain assumptions.
+- Added reproducible Python financial calculations, data checks, sensitivity output and automated tests. The Python and Excel models use the same baseline inputs but are not automatically synchronized after manual changes.
+- The portfolio is a research and modelling study, not a live implementation or completed client engagement. Do not claim independent mastery of AI-assisted additions without reviewing the calculations and code.
+- Original source materials remain with the owner. The revised package is the publication version; do not combine it with the older financial workbook or old business case.

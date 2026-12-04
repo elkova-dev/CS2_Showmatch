@@ -1,0 +1,13 @@
+check,result
+unique_sources,PASS
+unique_tournaments,PASS
+unique_showmatches,PASS
+source_references_resolve,PASS
+match_and_sponsor_tournament_links,PASS
+participant_match_links,PASS
+unique_participant_records,PASS
+unknown_audience_not_zero,PASS
+valid_winner,PASS
+valid_audience_metrics,PASS
+one_showmatch_per_sample_event,PASS
+roster_conflict_documented,PASS
