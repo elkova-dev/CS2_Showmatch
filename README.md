@@ -31,5 +31,7 @@ python -m unittest discover -s tests -v
 ```
 The model and data checks run using the Python standard library; matplotlib is only needed for the chart. The script does not fetch live data. The CSVs are a manually curated historical snapshot. Changes to Excel inputs do not automatically update the baseline CSV; edit the CSV separately to reproduce modified scenarios in Python.
 
-## Evidence and scope
-No organizer or Valve approval, primary survey, sponsor commitment, implementation, revenue or ROI is claimed. Historical trackers may revise published values. The Budapest roster conflict is retained. The source register documents precisely what was re-checked. See [methodology](documentation/methodology.md) and [revision notes](documentation/REVISION_NOTES.md).
+## Research Scope & Limitations
+This independent case study evaluates the commercial potential of CS2 Major showmatches using publicly available data and scenario-based financial modeling.
+
+Financial projections are illustrative estimates rather than actual commercial results. Data sources, assumptions, and limitations are documented in the methodology and source register.
