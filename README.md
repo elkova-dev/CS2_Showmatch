@@ -1,9 +1,12 @@
 # CS2 Major showmatch: commercial analytics & financial modelling
+**Tools:** Python · Excel · Matplotlib · CSV · Git
+
+**Skills:** Business Analytics · Financial Modeling · Market Research · Data Validation · Sensitivity Analysis · KPI Development
 
 **Independent portfolio case | Research snapshot: 4 December 2026**
 
 ## Business question
-Can a CS2 Major showmatch become a measurable, sponsor-funded fan activation without relying on an unapproved in-game collectible?
+Can CS2 Major showmatches generate measurable commercial value through sponsorship and fan engagement?
 
 ## Results
 - Three historical Majors and three showmatches are documented. The largest event-wide peak in the sample was Cologne (2.751 million). Event-wide audience is not showmatch reach.
